@@ -60,7 +60,7 @@ $checks[] = qp_check(qp_file_ok(__DIR__ . '/contact.php'), 'api/contact.php');
 $checks[] = qp_check(qp_file_ok(__DIR__ . '/banners.php'), 'api/banners.php');
 
 // Página principal
-$checks[] = qp_check(qp_file_ok($root . '/quality_parts_index.html'), 'quality_parts_index.html (página principal)');
+$checks[] = qp_check(qp_file_ok($root . '/index.html'), 'index.html (página principal)');
 $checks[] = qp_check(qp_file_ok($root . '/index.html'), 'index.html (redirección)');
 
 // JavaScript
@@ -141,7 +141,7 @@ $allOk = $passed === $total;
     <div class="warn">
       <strong>Importante</strong>
       Elimina <code>api/verificar.php</code> del servidor cuando termines las pruebas.
-      Luego prueba el <a href="../quality_parts_index.html#contacto">formulario de contacto</a>.
+      Luego prueba el <a href="../index.html#contacto">formulario de contacto</a>.
     </div>
   </div>
 </body>

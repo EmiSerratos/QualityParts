@@ -1,5 +1,5 @@
 # Quality Parts — configuración GoDaddy (Apache / cPanel)
-DirectoryIndex quality_parts_index.html index.html index.php
+DirectoryIndex index.html index.php
 
 AddDefaultCharset UTF-8
 Options -Indexes

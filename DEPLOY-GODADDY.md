@@ -40,8 +40,7 @@ Debe mostrar todas las comprobaciones en verde. Si falta alguna imagen, revisa l
 
 ### 4. Probar el sitio
 
-- Inicio: `https://tudominio.com/` (redirige solo)
-- Página principal: `https://tudominio.com/quality_parts_index.html`
+- Página principal: `https://tudominio.com/` o `https://tudominio.com/index.html`
 - Formulario: sección Contacto → enviar prueba
 - API banners: `https://tudominio.com/api/banners.php` → debe responder JSON
 
@@ -53,8 +52,8 @@ Usa FileZilla o el administrador de archivos de cPanel. Sube **el contenido** de
 
 ```
 public_html/
-├── index.html
-├── quality_parts_index.html
+├── index.html                  (página principal)
+├── quality_parts_index.html    (redirección legacy → index.html)
 ├── .htaccess
 ├── .user.ini
 ├── qp_blanco.png
@@ -164,7 +163,7 @@ cd "/Volumes/Emi SSD/Documentos/Quality Parts/PagWeb_QP"
 php -S localhost:8080
 ```
 
-Abre: http://localhost:8080/quality_parts_index.html
+Abre: http://localhost:8080/
 
 En local el correo puede fallar; en GoDaddy funcionará con el buzón del dominio.
 
@@ -186,4 +185,4 @@ En local el correo puede fallar; en GoDaddy funcionará con el buzón del domini
 
 - **Nuevo banner:** sube `banner_N.png` a la raíz
 - **Cambiar correo destino:** edita `mail_to` en `api/config.php`
-- **Nueva promoción:** edita la sección `#promociones` en `quality_parts_index.html`
+- **Nueva promoción:** edita la sección `#promociones` en `index.html`
