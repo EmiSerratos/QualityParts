@@ -1,0 +1,46 @@
+IMÁGENES NECESARIAS PARA EL SITIO EN PRODUCCIÓN
+==============================================
+
+Coloca estos archivos ANTES de ejecutar empaquetar.sh o subir por FTP.
+
+RAÍZ (public_html/)
+-------------------
+qp_blanco.png          Logo blanco (navbar, marquee)
+wa.png                 Icono botón WhatsApp
+banner_1.png           Carrusel inicio (mínimo 1)
+banner_2.png           Carrusel inicio (opcional)
+banner_3.jpg           Carrusel inicio (opcional, cualquier extensión válida)
+
+assets/
+-------
+mercadolibre-logo.png  Logo ML en sección promociones
+
+assets/promos/
+--------------
+modulo-encendido-delphi.png
+sensor-maf-bosch.png
+sensor-tps-hitachi.png
+
+assets/marcas/  (logos PNG — varios SVG ya están incluidos)
+--------------
+acdelco.png
+bruck.png
+dayco.png
+delphi.png
+gm.png
+lucas_oil.png
+mte_thomson.png
+neolux.png
+ngk.png
+novita.png
+philips.png
+quality_parts_oe.png
+seg.png
+standar.png
+volkswagen.png
+zen.png
+
+Ya incluidos en el repo (no hace falta subirlos de nuevo):
+  injetech.svg, total_parts.svg, zm.svg
+
+Si falta un logo PNG, la página muestra solo el nombre de la marca (fallback automático).

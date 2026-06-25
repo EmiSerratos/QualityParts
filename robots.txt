@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /api/verificar.php
+Disallow: /api/config.php
+Disallow: /api/config.local.php

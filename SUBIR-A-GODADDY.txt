@@ -1,0 +1,27 @@
+QUALITY PARTS — SUBIR A GODADDY (RESUMEN)
+=========================================
+
+1. IMÁGENES
+   Revisa assets/IMAGENES-NECESARIAS.txt y coloca qp_blanco.png, wa.png,
+   banner_1.png (mínimo) y el resto de assets en tu carpeta local.
+
+2. CREAR ZIP
+   En Terminal:
+   cd "/Volumes/Emi SSD/Documentos/Quality Parts/PagWeb_QP"
+   ./empaquetar.sh
+
+3. SUBIR
+   GoDaddy → cPanel → Administrador de archivos → public_html
+   Cargar quality-parts-godaddy.zip → Extraer → borrar el .zip
+
+4. VERIFICAR
+   Abrir: https://tudominio.com/api/verificar.php
+   Corregir lo que salga en rojo.
+
+5. CORREO (si el formulario no envía)
+   Crear api/config.local.php con SMTP (ver DEPLOY-GODADDY.md)
+
+6. LIMPIAR
+   Borrar api/verificar.php del servidor cuando todo funcione.
+
+Guía completa: DEPLOY-GODADDY.md

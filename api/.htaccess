@@ -1,0 +1,10 @@
+# Proteger archivos de configuración (no descargables por HTTP)
+<Files "config.php">
+  Require all denied
+</Files>
+<Files "config.local.php">
+  Require all denied
+</Files>
+<Files "config.example.php">
+  Require all denied
+</Files>
